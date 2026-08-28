@@ -21,6 +21,22 @@
 
 对照图的下半部分使用完整适配（contain）：尽量完整展示海报四边、内部留白和全部拼贴内容，不裁切海报；比例不匹配时使用与海报背景一致的暖白或极浅灰补边。
 
+## 示例图
+
+以下示例均为“上：原照片｜下：动物轮廓视觉转译海报”的对照展示。
+
+### 川西花海 × 喜马拉雅兀鹫
+
+![川西花海与喜马拉雅兀鹫上下对照](examples/sichuan-plateau-vulture-before-after.png)
+
+### 格聂南线 × 雪豹
+
+![格聂南线与雪豹上下对照](examples/genyen-snow-leopard-before-after.png)
+
+### 武汉滨水 × 苍鹭
+
+![武汉滨水与苍鹭上下对照](examples/wuhan-heron-before-after.png)
+
 ## 使用方式
 
 在 Codex 中显式调用：
@@ -53,6 +69,10 @@ photo-animal-transposition-poster/
 ├── SKILL.md
 ├── README.md
 ├── LICENSE
+├── examples/
+│   ├── sichuan-plateau-vulture-before-after.png
+│   ├── genyen-snow-leopard-before-after.png
+│   └── wuhan-heron-before-after.png
 └── agents/
     └── openai.yaml
 ```
@@ -72,6 +92,15 @@ git clone https://github.com/zhu930824/photo-animal-transposition-poster.git pho
 ```
 
 其中 `<CODEX_HOME>` 是当前 Codex 环境的配置目录。
+
+## 作者与社交媒体
+
+作者：深海
+
+- 小红书：[K同学](https://www.xiaohongshu.com/user/profile/5f83eaa5000000000100457b)
+- 抖音：[Kismet](https://www.douyin.com/user/MS4wLjABAAAAlna6iIIWJPHlo_9m0O0xwXwMkRuFT5DhVd7aixyTSxc)
+- X（Twitter）：[@mylittlecoka](https://x.com/mylittlecoka)
+- 微信公众号：深海的AI手记
 
 ## 许可证
 
