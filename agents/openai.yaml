@@ -1,0 +1,5 @@
+interface:
+  display_name: "动物轮廓·照片转译海报"
+  short_description: "从照片结构与情绪自动选择动物，生成克制留白的艺术海报"
+  default_prompt: "使用 $photo-animal-transposition 分析我上传的照片，自动选择合适的动物轮廓并生成艺术转译海报。"
+
